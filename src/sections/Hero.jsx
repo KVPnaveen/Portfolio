@@ -79,8 +79,6 @@ const Hero = () => {
             <a
               href="/assets/Naveen_Madhawa_CV.pdf"
               download="Naveen_Madhawa_CV.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
               aria-label="Download Naveen Madhawa's CV"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#FF8A00]/30 bg-[#FF8A00]/5 px-4.5 sm:px-6 py-2.5 sm:py-3.5 text-xs sm:text-base font-bold text-slate-800 dark:text-slate-200 hover:bg-[#FF8A00]/10 hover:border-[#FF8A00]/50 transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 whitespace-nowrap min-w-[130px] sm:min-w-[170px]"
             >
